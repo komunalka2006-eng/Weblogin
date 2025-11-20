@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: monospace;
+  background-color: rgb(ffffff);
+  color: #00e5ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box, .admin-box, .user-box {
+  border: 2px solid #00d5ff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 320px;
+  background: rgba(ffffff);
+  box-shadow: 0 0 15px #00d5ff;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #00d5ff;
+  text-shadow: 0 0 10px #00d5ff;
+}
+
+input, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border: 1px solid #00e5ff;
+  border-radius: 5px;
+  background: rgb(ffffff);
+  color: #00e5ff;
+}
+
+button:hover {
+  background: #00e5ff;
+  color: rgb(ffffff);
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #00d5ff;
+  padding: 5px;
+}
+
+.checkbox {
+  text-align: left;
+  margin-top: 10px;
+}
